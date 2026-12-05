@@ -1,0 +1,13 @@
+id,date,category,description,amount
+E001,2026-01-02,Food,Groceries,1200.0
+E002,2026-01-03,Transport,Bus pass,500.0
+E003,2026-01-04,Food,Lunch,250.0
+E004,2026-01-05,Shopping,Notebook,300.0
+E005,2026-01-06,Utilities,Electricity bill,1500.0
+E006,2026-01-07,Food,Vegetables,400.0
+E007,2026-01-08,Transport,Auto fare,180.0
+E008,2026-01-10,Unknown,Household supplies,650.0
+E010,2026-01-12,Shopping,Clothes,2200.0
+E011,2026-01-13,Utilities,Water bill,400.0
+E012,2026-01-15,Food,Snacks,150.0
+E013,2026-01-16,Entertainment,Streaming subscription,299.0

@@ -1,0 +1,33 @@
+WEEK 1 MINI-LAB – TESTING EVIDENCE
+==================================
+
+Command: /opt/pyvenv/bin/python -m unittest discover -s tests -v
+Exit code: 0
+
+----- TEST OUTPUT -----
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_all_amounts_missing_become_zero (test_expense_analysis.TestExpenseProject.test_all_amounts_missing_become_zero) ... /opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+ok
+test_category_totals (test_expense_analysis.TestExpenseProject.test_category_totals) ... ok
+test_empty_dataset_raises_error (test_expense_analysis.TestExpenseProject.test_empty_dataset_raises_error) ... ok
+test_missing_category_is_labelled_unknown (test_expense_analysis.TestExpenseProject.test_missing_category_is_labelled_unknown) ... ok
+test_normal_cleaning_removes_duplicate_and_fills_missing (test_expense_analysis.TestExpenseProject.test_normal_cleaning_removes_duplicate_and_fills_missing) ... ok
+test_zero_amount_is_valid_boundary_value (test_expense_analysis.TestExpenseProject.test_zero_amount_is_valid_boundary_value) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.021s
+
+OK
+
+----- RESULT -----
+PASS
